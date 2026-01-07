@@ -1,0 +1,44 @@
+Unit 1
+
+Bret May
+I am here because I want to teach computer science to you, and to help as much as I can.
+Reach out at any time to one of the following places.
+CTU Messenger 
+bmay2@coloradotech.edu 
+719.684.3260
+
+Deliverables
+- Discussion board
+- Live chat extra credit
+LIVE CHATS
+
+On Tuesday’s, the time is posted in the classroom.
+Note: It is possible the time and date could change
+
+- Interactive Assignments
+- Labs
+
+OFFICE HOURS
+On Sundays, the time is posted in the classroom.
+
+More on the classroom
+
+Work on IAs first and then do the labs.
+Two discussion boards - Get them done! An easy 85 points.
+Perspective on Questions 
+I find errors in students work in line with things I went over in the live chat.
+I have students have completed labs and it shows 0 in CTU. If you do a lab for example and get 8 or 10 points and nothing shows up in CTU grades, please reach out. 
+Reach out if you are having issues with labs or IAs. 
+Information Sharing
+I will do my best to share as much information as possible.
+
+Live chats
+1st part of the live chat is going over the classroom, then zybooks(IAs), and then labs. This way if you need to review the recording for a lab you can go to the second half.
+Extra credit – for joining the live chat or if you missed the live chat, posting 200+ word essay on the live chat.
+Zybooks
+I go over the labs on live chats
+I do code examples during the live chats, and I will post the code in announcements.
+I will do a Zybooks walkthrough
+
+CTU Service Desk 800-840-8968
+CTU Tech Support 866-907-4213
