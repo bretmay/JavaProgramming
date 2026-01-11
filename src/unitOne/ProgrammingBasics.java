@@ -1,3 +1,4 @@
+package unitOne;
 //enable the app to accept input
 import java.util.Scanner;
 
