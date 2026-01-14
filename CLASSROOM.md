@@ -42,3 +42,15 @@ I will do a Zybooks walkthrough
 
 CTU Service Desk 800-840-8968
 CTU Tech Support 866-907-4213
+
+---------------------------------------------------------------------------------
+
+Unit 2
+This week's obectives
+Live chat extra credit
+Interactive Assignments 2.1 - 2.8
+Labs 2.9 Optional Labs 2.11 & 2.12
+Discussion Board and zybooks grades posted
+git clone https://github.com/bretmay/JavaProgramming.git
+questions 
+anything I missed?
