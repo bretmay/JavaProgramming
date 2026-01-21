@@ -54,3 +54,15 @@ Discussion Board and zybooks grades posted
 git clone https://github.com/bretmay/JavaProgramming.git
 questions 
 anything I missed?
+
+--------------------------------------------------------------------------------
+
+Unit 3
+This week's obectives
+Live chat extra credit
+Interactive Assignments 3.1 - 3.6
+Labs 3.7 & 3.8
+Discussion Board and zybooks grades posted
+git clone https://github.com/bretmay/JavaProgramming.git
+questions 
+anything I missed?
