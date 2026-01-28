@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"unitFour","c":"IAExamples4","l":"average(double[])"},{"p":"unitFour","c":"IAExamples4","l":"IAExamples4()","u":"%3Cinit%3E()"},{"p":"unitFour","c":"IAExamples4","l":"main(String[])","u":"main(java.lang.String[])"},{"p":"unitFour","c":"IAExamples4","l":"max(int, int)","u":"max(int,int)"}];updateSearchResults();

@@ -1,3 +1,5 @@
+Java Programming: CS226
+
 Unit 1
 
 Bret May
@@ -44,6 +46,7 @@ CTU Service Desk 800-840-8968
 CTU Tech Support 866-907-4213
 
 ---------------------------------------------------------------------------------
+Java Programming: CS226
 
 Unit 2
 This week's obectives
@@ -56,13 +59,28 @@ questions
 anything I missed?
 
 --------------------------------------------------------------------------------
+Java Programming: CS226
 
 Unit 3
-This week's obectives
+This week's objectives
 Live chat extra credit
 Interactive Assignments 3.1 - 3.6
 Labs 3.7 & 3.8
 Discussion Board and zybooks grades posted
+git clone https://github.com/bretmay/JavaProgramming.git
+questions 
+anything I missed?
+
+---------------------------------------------------------------------------------
+Java Programming: CS226
+Writing and Using Methods
+
+Unit 4
+This week objectives
+Live chat extra credit
+Interactivce Assignments 4.1 - 4.7
+Labs 4.8 - 4.10
+Zybooks grades posted
 git clone https://github.com/bretmay/JavaProgramming.git
 questions 
 anything I missed?
