@@ -84,3 +84,18 @@ Zybooks grades posted
 git clone https://github.com/bretmay/JavaProgramming.git
 questions 
 anything I missed?
+
+---------------------------------------------------------------------------------
+Java Programming: CS226
+Intro to Object-Oriented Prog.
+
+Unit 5
+This week objectives
+Live chat extra credit
+Interactivce Assignments 5.1 - 5.10
+No labs
+Zybooks grades posted
+Incompletes/Extensions
+git clone https://github.com/bretmay/JavaProgramming.git
+questions 
+anything I missed?
